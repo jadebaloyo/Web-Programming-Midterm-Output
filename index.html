@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Profile Page - Lab 3</title>
+    <link rel="stylesheet" href="jade_css.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Hero Section -->
+        <header class="hero">
+            <div class="hero-content">
+                <img src="profile_pic.png" alt="Profile Picture" class="profile-img" id="profileImg">
+                <h1>Princess Jade Delos Reyess</h1>
+                <p id="jobTitle">Full Stack Developer & UI/UX Enthusiast</p>
+                <p id="greeting"></p>
+            </div>
+        </header>
+
+        <!-- Control Panel -->
+        <div class="control-panel">
+            <button id="themeBtn">☀️ Toggle Light Mode</button>
+            <button id="editJobBtn">✏️ Edit Job Title</button>
+            <button id="toggleSkillsBtn">👁️ Hide Skills</button>
+        </div>
+
+        <!-- Content Area -->
+        <div class="content">
+            <!-- About Section -->
+            <section class="card">
+                <h2>About Me</h2>
+                <p>I'm a creative developer passionate about building beautiful, functional web experiences. With a strong foundation in both frontend and backend technologies, I love turning complex problems into elegant solutions. When I'm not coding, you'll find me exploring new design trends or contributing to open-source projects.</p>
+            </section>
+
+            <!-- Skills Section -->
+            <section class="card" id="skillsSection">
+                <h2>Technical Skills</h2>
+                <div class="search-wrapper">
+                    <input type="text" id="skillSearch" placeholder="🔍 Search skills..." class="search-input">
+                </div>
+                <ul class="skills-grid" id="skillsList">
+                    <li class="skill-tag">Linux</li>
+                    <li class="skill-tag">Cryptography</li>
+                    <li class="skill-tag">Cloud</li>
+                    <li class="skill-tag">Monitoring</li>
+                    <li class="skill-tag">Automation</li>
+                    <li class="skill-tag">Threats</li>
+                    <li class="skill-tag">Networking</li>
+                    <li class="skill-tag">Forensics</li>
+                    <li class="skill-tag">Scripting</li>
+                    <li class="skill-tag">SIEM</li>
+                    <li class="skill-tag">Hardening</li>
+                    <li class="skill-tag">Vulnerabilities</li>
+                    <li class="skill-tag">AWS</li>
+                    <li class="skill-tag">Figma</li>
+                    <li class="skill-tag">Responsive Design</li>
+                    <li class="skill-tag">REST APIs</li>
+                </ul>
+            </section>
+
+            <!-- Contact Form -->
+            <section class="card">
+                <h2>Get In Touch</h2>
+                <form id="contactForm" onsubmit="return validateForm()">
+                    <div class="form-group">
+                        <label for="nameField">Your Name</label>
+                        <input type="text" id="nameField" placeholder="John Doe">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="emailField">Email Address</label>
+                        <input type="email" id="emailField" placeholder="john.doe@example.com">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="msgBox">Message</label>
+                        <textarea id="msgBox" maxlength="200" placeholder="Tell me about your project or just say hi!"></textarea>
+                        <p class="character-count">Characters remaining: <span id="counter">200</span></p>
+                    </div>
+                    
+                    <input type="submit" value="Send Message" class="submit-btn">
+                </form>
+            </section>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <p>© Baloyo, Princess Jade.</p>
+        </footer>
+    </div>
+</body>
+</html>
